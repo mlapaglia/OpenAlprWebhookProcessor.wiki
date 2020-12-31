@@ -1,4 +1,3 @@
-# Camera Configuration
 This project currently only supports Hikvision cameras that use `Digest` authentication. On newer firmwares this is an option that can be enabled.
 
 * Enable Digest authentication
