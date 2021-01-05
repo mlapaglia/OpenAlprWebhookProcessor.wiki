@@ -1,0 +1,2 @@
+Webhooks sent to the service are stored in a local sqlite database. These results can be queried using the swagger endpoint found at the root of the application:
+![image](https://user-images.githubusercontent.com/4184746/103607969-37c57a00-4ee8-11eb-8a56-d3eebb07018c.png)
