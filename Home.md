@@ -1,1 +1,1 @@
-Welcome to the OpenAlprWebhookProcessor wiki!
+Welcome to the OpenAlprWebhookProcessor wiki! [Official forum thread](https://ipcamtalk.com/threads/openalpr-webhook-processor-for-ip-cameras.53364/) for general questions and troubleshooting.
