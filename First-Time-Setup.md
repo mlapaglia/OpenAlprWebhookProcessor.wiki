@@ -9,3 +9,12 @@ On the `Cameras` settings page add the cameras that are linked with OpenALPR,
 `Day/Night Toggle` controls changing the cameras between day and night mode using the sunrise sunset of the given the supplied GPS coordinates.
 Included is the ability to modify the camera's zoom and focus values. `Current Zoom` and `Current Focus` can be used to temporarily find the desired focus and zoom values during day and night mode. Copy the values into the `Day` or `Night` fields to execute those values during the day night transition.
 `Trigger Night Mode` and `Trigger Day Mode` can be used to temporarily toggle cameras between the two for testing.
+
+# OpenALPR Agent Configuration
+If you wish to use the "scrape" functionality the following settings must be enabled in agent's `alprd.conf`:
+
+```
+web_server_enabled = 1
+websockets_enabled = 1
+web_server_debug = 1
+```
