@@ -39,7 +39,7 @@ Go ahead and press `Apply` and it should configure and start the container. It w
 
 ![](https://i.ibb.co/S7ZhX8F/5.png)
 
-## Linux Docker Setup
+# Linux Docker Setup
 
 First thing we have to do is make sure we have docker installed. This can be verified by running `docker -v`. If its not installed, run the following commands:
 ```
